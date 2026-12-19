@@ -1,0 +1,50 @@
+{
+  "schema": "acadeck-edits/1.0",
+  "message": "Round 1: tighten the question slide and make the limitations page actionable",
+  "ops": [
+    {
+      "op": "set_title",
+      "slide": 2,
+      "text": "Is reporter signal predictable across four doses?",
+      "reason": "Shorten the title to a single question the audience can repeat."
+    },
+    {
+      "op": "set_bullets",
+      "slide": 2,
+      "items": [
+        {
+          "text": "Prior work tested a single dose, so monotonic and threshold responses were indistinguishable.",
+          "evidence": "p. 1, Introduction"
+        },
+        {
+          "text": "Here we measure reporter signal at 0, 5, 10 and 20 µM in three cell backgrounds.",
+          "evidence": "p. 1, Abstract"
+        }
+      ],
+      "reason": "Replace the two long extracted sentences with the gap and the design in parallel form."
+    },
+    {
+      "op": "set_notes",
+      "slide": 2,
+      "text": "Start from the single-dose limitation: it makes a monotonic response and a threshold look the same. Then state the four-dose design. Ask the audience to hold one question: where does the signal start to rise?",
+      "reason": "Give the presenter a concrete opening and a forward hook."
+    },
+    {
+      "op": "set_bullets",
+      "slide": 7,
+      "items": [
+        {
+          "text": "Three cell backgrounds and a 24 h observation window were tested.",
+          "evidence": "p. 2, Limitations"
+        },
+        {
+          "text": "In vivo conditions were not tested; additional backgrounds and a longer time course remain open.",
+          "evidence": "p. 2, Limitations"
+        }
+      ],
+      "reason": "Keep the page unchanged in substance but normalise the bullet style after review."
+    }
+  ],
+  "example": true,
+  "example_note": "Synthetic example edit round applied to the generated regular demo deck; not an official case result."
+}
